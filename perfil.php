@@ -1,0 +1,1 @@
+<?php include_once("bd/perfil.php"); ?>
